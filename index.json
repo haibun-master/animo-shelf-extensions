@@ -1,0 +1,12 @@
+[
+  {
+    "name": "AnimoFlix",
+    "search": "https://animoflix.to/catalogue/?search={q}",
+    "series": "^/anime/[^/]+/?$"
+  },
+  {
+    "name": "Crunchyroll",
+    "search": "https://www.crunchyroll.com/fr/search?q={q}",
+    "series": "^/(fr/)?series/"
+  }
+]
