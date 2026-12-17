@@ -3,5 +3,10 @@
     "name": "AnimoFlix",
     "search": "https://animoflix.to/catalogue/?search={q}",
     "series": "^/anime/[^/]+/?$"
+  },
+  {
+    "name": "Voiranime-Sama",
+    "search": "https://voiranime-sama.cloud/search?q={q}",
+    "prefix": "/voiranime/"
   }
 ]
