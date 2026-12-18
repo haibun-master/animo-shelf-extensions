@@ -1,0 +1,27 @@
+[
+  {
+    "name": "AnimoFlix",
+    "search": "https://animoflix.to/catalogue/?search={q}",
+    "series": "^/anime/[^/]+/?$"
+  },
+  {
+    "name": "Voiranime-Sama",
+    "search": "https://voiranime-sama.cloud/search?q={q}",
+    "prefix": "/voiranime/"
+  },
+  {
+    "name": "Anisama",
+    "search": "https://anisama.fr/recherche/?q={q}",
+    "series": "^/catalogue/[^/]+/?$"
+  },
+  {
+    "name": "FRAnime",
+    "search": "https://franime.fr/recherche?search={q}",
+    "series": "^/anime/[^/]+/?$"
+  },
+  {
+    "name": "AnimeVOST",
+    "search": "https://animevost.fr/catalogue?q={q}",
+    "series": "^/anime/[^/]+/?$"
+  }
+]
